@@ -26,7 +26,7 @@ ros2 run v4l2_camera v4l2_camera_node --ros-args \
 -p "image_raw.foxglove.encoder:=h264_nvenc" \
 -p "video_device:=/dev/video0"
 
-'''
+```
 
 ##In base station laptop
 -Open Foxglove Studio.
