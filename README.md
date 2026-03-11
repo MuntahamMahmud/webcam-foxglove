@@ -27,14 +27,16 @@ ros2 run v4l2_camera v4l2_camera_node --ros-args \
 -p "video_device:=/dev/video0"
 
 ```
+--- 
+#In base station laptop
 
-##In base station laptop
 -Open Foxglove Studio.
 -Click Open Connection → Select Foxglove WebSocket.
 -Enter URL: ws://rover.local:8765
 -Recommended panel settings
  --Image  to  image_raw/foxglove  to Set transport to compress
-'''bash
+```
 ##performance scrutiny in nano
 -sudo tegrastats
 check if the nvenc stat is under 15% . if its 0% cpu is doing all the work , which will make the feed laggy
+```
