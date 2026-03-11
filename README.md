@@ -31,10 +31,14 @@ ros2 run v4l2_camera v4l2_camera_node --ros-args \
 #In base station laptop
 
 -Open Foxglove Studio.
+
 -Click Open Connection → Select Foxglove WebSocket.
+
 -Enter URL: ws://rover.local:8765
+
 -Recommended panel settings
- --Image  to  image_raw/foxglove  to Set transport to compress
+
+--Image  to  image_raw/foxglove  to Set transport to compress
 ```
 ##performance scrutiny in nano
 -sudo tegrastats
